@@ -10,7 +10,6 @@ vscode.nvim-modern is a fork of [vscode.nvim](https://github.com/Mofiqul/vscode.
 - **Snapshot testing:** Every change is captured in snapshots, making differences between commits easy to review and unintended changes easy to catch, for both humans and AI.
 - **Neovim only:** Support is limited to Neovim, since that's what the snapshot tests can verify.
 - **First-class light theme:** Light Modern gets the same care as Dark Modern rather than being an afterthought, thanks to a refactor that decouples variable names from their functionality.
-- **Frequent updates:** Releases come more often than upstream because [@MartenBE](https://github.com/MartenBE) uses this theme daily.
 
 ![VSCode.nvim](./demo.png)
 
