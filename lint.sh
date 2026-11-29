@@ -16,4 +16,3 @@ fi
 
 stylua --version
 git ls-files -z '*.lua' | xargs -0 --no-run-if-empty stylua --check
-echo "OK stylua"
