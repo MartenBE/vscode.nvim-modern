@@ -5,6 +5,7 @@
 @attribute.scss, fg=#D7BA7D
 @boolean, fg=#569CD6
 @character, fg=#CE9178
+@character.printf, fg=#9CDCFE
 @character.special, fg=#D7BA7D
 @comment, fg=#6A9955
 @comment.error, fg=#6A9955
