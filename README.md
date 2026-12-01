@@ -69,24 +69,27 @@ vim.o.background = "light"
 local vscode = require("vscode")
 local c = require("vscode.colors").get_colors()
 
+-- Default values:
 vscode.setup({
     -- Alternatively set style in setup
     -- style = "light"
+    -- or
+    -- style = "dark"
 
     -- Enable transparent background
-    transparent = true,
+    transparent = false,
 
     -- Enable italic comment
-    italic_comments = true,
+    italic_comments = false,
 
     -- Enable italic inlay type hints
-    italic_inlayhints = true,
+    italic_inlayhints = false,
 
     -- Underline `@markup.link.*` variants
-    underline_links = true,
+    underline_links = false,
 
     -- Disable nvim-tree background color
-    disable_nvimtree_bg = true,
+    disable_nvimtree_bg = false,
 
     -- Apply theme colors to terminal
     terminal_colors = true,
@@ -94,14 +97,16 @@ vscode.setup({
     -- Override palette colors (see `./lua/vscode/colors.lua`).
     -- This replaces every use of that palette color, not one highlight group.
     color_overrides = {
-        d_gray_150 = "#FFFFFF",
+        -- E.g.
+        -- d_gray_150 = "#FFFFFF",
     },
 
     -- Override highlight groups (see `./lua/vscode/theme.lua`)
+    -- This supports the same value table as `vim.api.nvim_set_hl`.
+    -- Use colors from this colorscheme by requiring `vscode.colors`!
     group_overrides = {
-        -- This supports the same value table as `vim.api.nvim_set_hl`.
-        -- Use colors from this colorscheme by requiring `vscode.colors`!
-        Cursor = { fg=c.d_blue_20, bg=c.d_green_70, bold=true },
+        -- E.g.
+        -- Cursor = { fg=c.d_blue_20, bg=c.d_green_70, bold=true },
     }
 })
 
